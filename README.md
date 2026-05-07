@@ -2,6 +2,8 @@
 
 土壤可见-近红外光谱数据分析平台
 
+<!-- ![光谱智析界面截图](docs/screenshot.png) -->
+
 ## 项目简介
 
 光谱智析是一个基于Python的土壤光谱数据分析平台，提供光谱数据管理、预处理、机器学习建模和数据查询等功能。
@@ -100,10 +102,10 @@ set DASHSCOPE_API_KEY=your-api-key       # Windows
 
 ```bash
 # 标准启动
-py -3 -m streamlit run app.py
+streamlit run app.py
 
 # 指定端口
-py -3 -m streamlit run app.py --server.port 8501
+streamlit run app.py --server.port 8501
 ```
 
 ### 数据准备
@@ -191,3 +193,7 @@ spectrum-analyzer/
 本项目基于 MIT License 开源，详见 [LICENSE](LICENSE) 文件。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## 贡献
+
+欢迎提交 Issue 和 Pull Request。
